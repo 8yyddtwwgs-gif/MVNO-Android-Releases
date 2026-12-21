@@ -1,0 +1,9 @@
+# Keep this repository limited to public distribution materials.
+/*
+!/.gitignore
+!/README.md
+!/SHA256SUMS.txt
+!/netlify.toml
+!/public/
+/public/*
+!/public/index.html
