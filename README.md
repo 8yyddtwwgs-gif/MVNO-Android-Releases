@@ -4,6 +4,10 @@
 
 **[Android 앱 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.07/MVNO_Notebook_v1.07_Sync.apk)** · [v1.07 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.07) · [SHA256SUMS.txt](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.07/SHA256SUMS.txt)
 
+**[앱 미리보기](https://mvno-notebook-v107.netlify.app/)** · [위젯](https://mvno-notebook-v107.netlify.app/#widgets) · [회선 검색](https://mvno-notebook-v107.netlify.app/#search) · [직접 정렬](https://mvno-notebook-v107.netlify.app/#sort)
+
+설치 없이 가상 회선으로 v1.07 화면을 체험할 수 있어요. 미리보기에서는 통신사에 접속하거나 입력한 정보를 저장하지 않아요.
+
 ## v1.07에서 달라진 점
 
 - **1×2 위젯**에서 월 데이터 잔여율을 긴 막대로 표시해요. 일일·이벤트 데이터가 모두 조회되면 아래에 나란히 표시하고, 한 종류만 조회되면 한 줄을 채워요. 통화·문자는 한도가 있고 잔여율을 확인할 수 있을 때만 옆에 표시해요.
@@ -19,7 +23,8 @@ Android 8.0 이상에서 설치할 수 있어요. 기존 v1.03 또는 v1.06을 �
 - 앱 이름은 내 회선 수첩 동기화예요.
 - 패키지 `com.mvno.notebook.sync` · 버전 `1.07.0-sync` · 버전 코드 107
 - APK 크기 753,865바이트
-- SHA-256 `1ff523f89763d90e7c510a3debf37ebeeb264cc6d5c2d64be62208bceed19af8`
+- APK SHA-256 `1ff523f89763d90e7c510a3debf37ebeeb264cc6d5c2d64be62208bceed19af8`
+- 미리보기 HTML SHA-256 `efb7e7f5865549fc4341691ea2e994cfedb47396f4b7ab6ffda3e7828c36d3d1`
 
 ## 이전 버전 미리보기
 
