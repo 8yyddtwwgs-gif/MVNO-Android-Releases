@@ -1,1 +1,1 @@
-1ff523f89763d90e7c510a3debf37ebeeb264cc6d5c2d64be62208bceed19af8  MVNO_Notebook_v1.07_Sync.apk
+03cf1f4d678e272c3e86f482760389e86ad3b979f32d2798fbfc4e0e9aab521e  MVNO_Notebook_v1.11_Sync.apk
