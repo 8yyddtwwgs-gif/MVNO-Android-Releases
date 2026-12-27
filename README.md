@@ -2,7 +2,7 @@
 
 회선별 잔여량, 월요금과 혜택, 가입·관리 일정을 한곳에서 확인하세요.
 
-[Android v1.11 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/raw/refs/heads/dist-v1.11/MVNO_Notebook_v1.11_Sync.apk) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
+[Android v1.11 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11_Sync.apk) · [v1.11 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.11) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
 
 ## 내 회선 수첩 v1.11 · 빌드 133
 
@@ -43,7 +43,7 @@ APK SHA-256
 
 `03cf1f4d678e272c3e86f482760389e86ad3b979f32d2798fbfc4e0e9aab521e`
 
-[HTML 체험판 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/raw/refs/heads/dist-v1.11/MVNO_Notebook_v1.11.html) · 가상 회선으로 동작하며 로그인, 인증, 동기화 및 설치는 시뮬레이션입니다.
+[HTML 체험판 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11.html) · 가상 회선으로 동작하며 로그인, 인증, 동기화 및 설치는 시뮬레이션입니다.
 
 ## 이전 버전 미리보기
 
