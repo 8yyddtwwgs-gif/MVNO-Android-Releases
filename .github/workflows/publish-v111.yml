@@ -1,0 +1,26 @@
+name: Publish signed v1.11
+on:
+  push:
+    branches: [publish-v1.11]
+    paths: ['.github/workflows/publish-v111.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check signed artifacts and publish v1.11
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -eu
+          for file in MVNO_Notebook_v1.11_Sync.apk SHA256SUMS.txt MVNO_Notebook_v1.11.html; do
+            gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/$file?ref=765c0aa14f2ba8d50fbca7e3ef4499b89119b286" > "$file"
+          done
+          echo '03cf1f4d678e272c3e86f482760389e86ad3b979f32d2798fbfc4e0e9aab521e  MVNO_Notebook_v1.11_Sync.apk' | sha256sum -c -
+          echo '1633fcbffab5c65e3d196697d2bca23fa15d5cbe1a5e7e81a5889374a985af87  MVNO_Notebook_v1.11.html' | sha256sum -c -
+          echo 'ee89054f4092f09f2fa0663de1f7d54ab7e38b41a77386d49dc1f8bc6cb87da0  SHA256SUMS.txt' | sha256sum -c -
+          sha256sum -c SHA256SUMS.txt
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$GH_REPO/contents/v111.md?ref=$GITHUB_SHA" > notes.md
+          gh release create v1.11 --target 1ce31b8411d0316430c89246b036c36c3536e994 --title '내 회선 수첩 v1.11 · Android' --notes-file notes.md --latest MVNO_Notebook_v1.11_Sync.apk SHA256SUMS.txt MVNO_Notebook_v1.11.html
