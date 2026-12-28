@@ -2,12 +2,18 @@
 
 회선별 잔여량, 월요금과 혜택, 가입·관리 일정을 한곳에서 확인하세요.
 
-[Android v1.11 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11_Sync.apk) · [v1.11 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.11) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
+[Android v1.12 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.12/MVNO-1.12-142.apk) · [v1.12 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.12) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
 
-## 내 회선 수첩 v1.11 · 빌드 133
+## 내 회선 수첩 v1.12 · 빌드 142
 
 Android 8.0 이상에서 사용하세요. 기존 앱을 삭제하지 않고 업데이트할 수 있습니다.
 
+**설치 전 기존 회선을 백업하세요.** 이번 버전부터 ‘추가 메모’가 삭제됩니다. 일반 ‘메모’는 유지됩니다.
+
+- 회선 상세에서 **연결된 이벤트 페이지 캡쳐하기**로 링크를 열고, 페이지가 로드되면 전체 페이지를 저장할 수 있습니다. **캡쳐된 페이지**에서 저장본을 확인하거나 삭제하세요.
+- 혜택 링크를 등록하거나 바꾸면 자동 캡처가 시작됩니다. 로그인 화면과 지연 로딩 때문에 일부 내용이 빠질 수 있으니 저장 결과를 확인하세요.
+- 조회 사이트 주소는 **회선 수정**에서 변경합니다. 다른 망의 가림 번호가 겹치면 새 회선 추가와 번호이동 중 하나를 고를 수 있습니다.
+- 암호화 백업에 캡처가 포함됩니다. 설정에서 선택한 백업 파일을 삭제할 수 있습니다.
 - 홈에서 조회가 끝난 시각을 초 단위로 확인하고 설정의 각 항목을 접고 펼칠 수 있습니다.
 - 앱 잠금은 지문을 먼저 확인하고 취소·오류·미등록 시 기기의 패턴, PIN 또는 비밀번호를 사용합니다. 기기에 화면 잠금이 없으면 먼저 등록하세요.
 - 위젯 번호 가리기는 꺼짐, 가운데만, 뒤 4자리만 중에서 선택하세요. 앱 잠금을 켜도 위젯은 표시됩니다.
@@ -31,19 +37,18 @@ Android 8.0 이상에서 사용하세요. 기존 앱을 삭제하지 않고 업�
 <details>
 <summary>앱 검증 결과 및 확인하지 못한 범위</summary>
 
-- 자동 테스트 94개 클래스 통과. 이 중 업데이트 검사는 42개 항목입니다.
-- 개인정보·매니페스트·위젯 정적 검사 106개와 배포 APK 검사 58개를 통과했습니다.
-- 기존 인증서와 APK v2 서명을 확인했습니다. 패키지는 `com.mvno.notebook.sync`입니다.
+- 자동 테스트 99개 클래스 통과. 이 중 업데이트 검사는 42개 항목입니다.
+- 개인정보·매니페스트·위젯 정적 검사 108개를 통과했습니다.
+- 기존 인증서와 APK v2·v3 서명을 확인했습니다. 패키지는 `com.mvno.notebook.sync`입니다.
 - 실기기 설치, 실제 지문 센서, 통신사 실계정 연동은 확인하지 않았습니다.
-- 앱에서도 **설정 → 백업과 앱 관리 → 앱 검증 결과**를 펼쳐 확인할 수 있습니다.
 
 </details>
 
 APK SHA-256
 
-`03cf1f4d678e272c3e86f482760389e86ad3b979f32d2798fbfc4e0e9aab521e`
+`e80ecd3e07a69f6f73f1ad762c66aa7a054e15b024981d2d1c5bfbfd42fa83fa`
 
-[HTML 체험판 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11.html) · 가상 회선으로 동작하며 로그인, 인증, 동기화 및 설치는 시뮬레이션입니다.
+[이전 v1.11 HTML 체험판 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11.html) · 가상 회선으로 동작하며 로그인, 인증, 동기화 및 설치는 시뮬레이션입니다.
 
 ## 이전 버전 미리보기
 
