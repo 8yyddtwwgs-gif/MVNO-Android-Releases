@@ -1,0 +1,32 @@
+name: Publish signed v1.13
+on:
+  push:
+    branches: [publish-v1.13]
+    paths: ['.github/workflows/publish-v113.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check signed artifacts and publish v1.13
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for file in MVNO-1.13-146.apk SHA256SUMS.txt; do
+            gh api --jq .content "repos/$GH_REPO/contents/$file?ref=6280b1742b645b4b36275c8f663a3c255a78f1fa" | base64 -d > "$file"
+          done
+          echo 'a791650eda5a1e7986fdf53c427ff482e8d2a990a9379c0523dcfacf5ba0a75a  MVNO-1.13-146.apk' | sha256sum -c -
+          echo 'ba28242ebff8b407dde8f7e93f632261e0106b6b70be312ad3e01f02397bd11d  SHA256SUMS.txt' | sha256sum -c -
+          sha256sum -c SHA256SUMS.txt
+          gh api --jq .content "repos/$GH_REPO/contents/v113.md?ref=$GITHUB_SHA" | base64 -d > notes.md
+          gh release create v1.13 --target 6280b1742b645b4b36275c8f663a3c255a78f1fa --title '내 회선 수첩 v1.13 · Android' --notes-file notes.md --latest MVNO-1.13-146.apk SHA256SUMS.txt
+
+          gh api "repos/$GH_REPO/releases/latest" --jq '.tag_name, .assets[].name' | tee latest.txt
+          grep -Fx v1.13 latest.txt
+          grep -Fx MVNO-1.13-146.apk latest.txt
+          mkdir check
+          gh release download v1.13 -D check
+          cd check && sha256sum -c ../SHA256SUMS.txt
