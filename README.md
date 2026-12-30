@@ -2,17 +2,19 @@
 
 회선별 잔여량, 월요금과 혜택, 가입·관리 일정을 한곳에서 확인하세요.
 
-[Android v1.13 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.13/MVNO-1.13-146.apk) · [v1.13 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.13) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
+[Android v1.14 APK 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.14/MVNO-1.14-154.apk) · [v1.14 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/tag/v1.14) · [전체 릴리스](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases) · [SHA256SUMS.txt](SHA256SUMS.txt)
 
-## 내 회선 수첩 v1.13 · 빌드 146
+## 내 회선 수첩 v1.14 · 빌드 154
 
 Android 8.0 이상에서 사용하세요. 기존 앱을 삭제하지 않고 업데이트할 수 있습니다.
 
 **설치 전 기존 회선을 백업하세요.** 1.12 이전 버전에서 업데이트하면 ‘추가 메모’가 삭제됩니다. 일반 ‘메모’는 유지됩니다.
 
-- 이벤트 페이지에서 **한 장으로 캡처**와 **분할 캡처**를 선택할 수 있습니다. 긴 페이지를 한 장으로 저장하면 해상도가 낮아질 수 있습니다. 작은 글자를 읽으려면 분할 캡처를 사용하세요.
-- 캡처 비교와 증빙 사진 관리, 월별 데이터·통화·문자 그래프, 통신비 요약, 그룹별 관리, 30일 휴지통과 자동 백업 기능을 추가했습니다. 자주 쓰지 않는 메뉴는 접을 수 있습니다.
-- 같은 마스킹 번호의 회선 구분과 조회 실패 표시를 개선했습니다.
+- 월별·일별 사용량 그래프를 같은 크기로 맞추고 올해와 직전 두 연도를 선택할 수 있게 했습니다. 저장 기록이 없는 날은 —로 표시됩니다.
+- 요금계산기에서 해지일을 선택하면 해당 월 1일부터 해지일까지의 예상 요금을 계산합니다.
+- 회선 관리에서 유지기간·할인·데이터 알림을 바로 설정할 수 있습니다. 오늘 조회한 데이터 잔량이 설정 기준 이하이면 홈 카드 테두리가 빨간색으로 바뀝니다.
+- 로그인 만료 시 기존 잔량에 이전 조회 표시를 붙이고, 마이알뜰폰 회선 전환 시 이전 사용량이 잘못 저장될 위험을 줄였습니다.
+- 증빙 사진 첨부와 검색 메뉴를 제거했습니다. 기존 저장 파일과 이벤트 페이지 캡처는 유지됩니다.
 - 혜택 링크를 등록하거나 바꾸면 자동 캡처가 시작됩니다. 로그인 화면과 지연 로딩 때문에 일부 내용이 빠질 수 있으니 저장 결과를 확인하세요.
 - 조회 사이트 주소는 **회선 수정**에서 변경합니다. 다른 망의 가림 번호가 겹치면 새 회선 추가와 번호이동 중 하나를 고를 수 있습니다.
 - 암호화 백업에 캡처가 포함됩니다. 설정에서 선택한 백업 파일을 삭제할 수 있습니다.
@@ -48,7 +50,7 @@ Android 8.0 이상에서 사용하세요. 기존 앱을 삭제하지 않고 업�
 
 APK SHA-256
 
-`a791650eda5a1e7986fdf53c427ff482e8d2a990a9379c0523dcfacf5ba0a75a`
+`32a4d678297a6441228d69ad13902455959b41572ca10e8fc3785dba3f9ca9e4`
 
 [이전 v1.11 HTML 체험판 다운로드](https://github.com/8yyddtwwgs-gif/MVNO-Android-Releases/releases/download/v1.11/MVNO_Notebook_v1.11.html) · 가상 회선으로 동작하며 로그인, 인증, 동기화 및 설치는 시뮬레이션입니다.
 
